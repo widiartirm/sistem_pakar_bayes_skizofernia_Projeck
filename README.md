@@ -1,0 +1,2 @@
+# sistem_pakar_bayes_skizofernia_Projeck
+Sistem Pakar Mendiagnosa Penyakit Skizofernia
